@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Maritime Training Institute - Home</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a2540;
+            background-image:  url('background.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+          .foot {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin: 0;
+            width: 100%;
+            padding: 0;
+        }
+
+        header {
+             display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 20px 10px 10px 10px;
+        }
+  .card {
+            width: 100%;
+            background-color :rgba(0, 40, 85, 0.88);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(2, 35, 82, 0.332);
+            display: flex;
+            flex-wrap: wrap;
+        }
+        
+            .bar1,.bar2,.bar4{
+border-radius: 10px;
+margin: 10px;
+flex: 1 1 180px;
+padding:20px ;
+color: white;
+background-color: rgba(0, 40, 85, 0.88) ;
+
+            }
+                 .omo {
+            background-color: rgba(0, 40, 85, 0.88);
+            color: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            padding: 16px;
+            width: 95%;
+            max-width: 800px;
+            margin: 16px auto;
+            box-sizing: border-box;
+        }
+
+        .omo a {
+            color: white;
+        }
+
+        .omo pre {
+            white-space: normal;
+            margin-bottom: 10px;
+            font-family: inherit;
+        }
+
+        .omo img {
+            min-width: 0;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .omo ul {
+            padding-left: 22px;
+        }
+
+        .foot {
+            width: 95%;
+            max-width: 800px;
+            margin: 16px auto;
+            padding: 0;
+            display: block;
+        }
+
+        .foot .card a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .foot .card > div {
+            margin-bottom: 14px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-align: left;
+            color: #ffffff;
+            text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+        }
+
+        .logo {
+            width: 200px;
+            height: 200px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color:  rgba(0, 40, 85, 0.88);
+            padding: 1px;
+            border: 3px solid rgba(77, 184, 255, 0.85);
+            box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.5);}
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 15px;
+            background-color: rgba(0, 40, 85, 0.88);
+            margin: 10px auto;
+            border-radius: 8px;
+            width: 95%;
+            max-width: 800px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: rgba(15, 102, 202, 0.88);
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px 0;
+            width: 95%;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        main h1 {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        main p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            line-height: 1.6;
+            margin: 0 auto 20px;
+        }
+
+        .btn {
+            background-color:  rgba(44, 126, 221, 0.88);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color:  rgba(0, 40, 85, 0.88);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 720px) {
+            header { flex-direction: column; text-align: center; gap: 20px; }
+            header h1 { text-align: center; font-size: 2rem; }
+            .logo { width: 150px; height: 150px; }
+        }
+    </style>
+</head>
+<body>
+    <div id="liquid-bg"></div>
+
+    <header>
+        <img src="logo.jpg" alt="Bahir Dar University Logo" class="logo">
+          <h1>Welcome to BDU <br>Maritime Academy!</h1>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="program.html">Programs</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section style=" width: 100%;
+            background-color: rgba(0, 40, 85, 0.88);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(2, 35, 82, 0.332);">
+        <h1>Ethiopian Maritime Training Institute</h1>
+        <p>Maritime training institution located at Bahir Dar University, Peda Campus.</p>
+        <a href="program.html" class="btn">View Programs</a></section>
+    </main>
+ <div class="foot">
+
+<section class="card">
+                <div class="bar1">
+
+                   
+
+                        <h3>Our Programs</h3>
+
+                        <p>
+                            Marine Engineering &
+                            Electro-Technical Officer
+                        </p>
+
+                 
+
+                </div>
+
+
+                <div class="bar2">
+
+                  
+
+                        <h3>Student Registration</h3>
+
+                        <p>Join our academy.</p>
+
+                    
+
+                </div>
+
+
+
+
+                <div class="bar4">
+
+                   
+
+                        <h3>Contact Us</h3>
+                        <p>Contact our academy official page</p>
+
+                 
+
+                </div>
+
+
+            </div>
+             <div class="omo">
+
+                    <h4>About Our Academy</h4>
+
+                    <p>
+
+                     
+<b><pre>
+                            The BDU Maritime Academy, in collaboration
+                            with the Ethiopian Maritime Training Institute
+                            (EMTI), provides high-quality maritime training
+                            at Bahir Dar University.</b></pre>
+
+                      
+
+                    </p>
+
+                    <a href="about.html">
+                        Learn More
+                    </a>
+
+                </div>
+
+
+
+
+                <div class="omo" id="programs" width:50%; style="display: flex;  ">
+
+                    <img src="rep.jpg" style="width: 50%; height: 400px; margin: 5px;">
+                    <img src="ship.jpg" style="width: 50%; height: 400px; margin: 5px;">
+                     
+
+                    
+
+                </div>
+
+            
+        </section>
+
+
+    <footer>
+        &copy; 2026 Ethiopian Maritime Training Institute - Bahir Dar University
+    </footer>
+
+</body>
+</html>

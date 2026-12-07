@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - Ethiopian Maritime Training Institute</title>
+
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a2540;
+            background-image: url('t.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+            margin: 0;
+            padding: 0 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 20px 10px 10px 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-align: left;
+            color: #ffffff;
+            text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+        }
+
+        .logo {
+            width: 200px;
+            height: 200px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: white;
+            padding: 1px;
+            border: 3px solid rgba(77, 184, 255, 0.85);
+            box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 15px;
+            background-color: rgba(0, 40, 85, 0.88);
+            margin: 10px auto;
+            border-radius: 12px;
+            width: 95%;
+            max-width: 800px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+            backdrop-filter: blur(6px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: background 0.3s, transform 0.2s;
+            font-size: 15px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #0077cc;
+        }
+
+        nav a:hover {
+            transform: translateY(-1px);
+        }
+
+        main {
+            flex: 1;
+            width: 100%;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .card {
+            background-color: rgba(10, 25, 47, 0.88);
+            padding: 32px;
+            width: 100%;
+            border-radius: 16px;
+            border: 1px solid rgba(77, 184, 255, 0.18);
+            border-top: 4px solid #4db8ff;
+            box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(6px);
+            display: grid;
+        }
+        
+
+        h1 {
+            margin-bottom: 10px;
+            color: #4db8ff;
+        }
+
+        p {
+            line-height: 1.7;
+            margin-bottom: 16px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 0.95rem;
+            display: block;
+            margin-bottom: 6px;
+            color: #cfe9ff;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 8px;
+            border: 2px solid transparent;
+            background-color: #f4f8fc;
+            font-size: 1rem;
+            margin: auto;
+            color: #111;
+            transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+        }
+
+        input::placeholder {
+            color: #8a97a6;
+        }
+
+        input:hover, select:hover {
+            background-color: #ffffff;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            background-color: #ffffff;
+            border-color: #4db8ff;
+            box-shadow: 0 0 0 4px rgba(77, 184, 255, 0.28);
+        }
+
+        .field-error {
+            display: block;
+            margin-top: 5px;
+            color: #ff6b6b;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        button {
+            display: grid;
+            background-color: #0077cc;
+            color: white;
+            width: auto;
+            min-width: 190px;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 4px;
+            box-shadow: 0 4px 12px rgba(0, 119, 204, 0.35);
+            transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            background-color: #005fa3;
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(0, 119, 204, 0.45);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        a:focus-visible, button:focus-visible {
+            outline: 3px solid #4db8ff;
+            outline-offset: 2px;
+        }
+
+        #resultMessage {
+            margin-top: 10px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+
+        .success {
+            color: #7CFC00;
+        }
+
+        .error {
+            color: #ff6b6b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.75);
+            font-size: 0.9rem;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 720px) {
+            body { margin: 16px; }
+            header { flex-direction: column; text-align: center; gap: 20px; }
+            header h1 { text-align: center; font-size: 2rem; }
+            .logo { width: 150px; height: 150px; }
+            .card { padding: 22px; }
+        }
+        </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Bahir Dar University Logo" class="logo">
+        <h1>Welcome to BDU <br>Maritime Academy!</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="program.html">Programs</a>
+        <a href="registration.html" class="active">Registration</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h1>Student registartion Portal </h1>
+            <p> Notice for Applicants: "Welcome to the BDU Maritime Academy
+            Registration Portal. Please review the required documents and
+            complete all fields below accurately. Upon submission, your
+            application will undergo administrative verification for final
+            approval."</p>
+
+            <form id="studentForm" novalidate>
+
+                <div>
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name">
+                </div>
+
+                <div>
+                    <label for="studentEmail">Email Address</label>
+                    <input type="email" id="studentEmail" placeholder="example@email.com">
+                </div>
+
+                <div>
+                    <label for="studentPhone">Phone Number</label>
+                    <input type="tel" id="studentPhone" placeholder="+2519XXXXXXXX or 09XXXXXXXX">
+                </div>
+
+                <div>
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password">
+                </div>
+
+                <div>
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Confirm your password">
+                </div>
+
+                <div>
+                    <label for="age">Age</label>
+                    <input type="number" id="age" oninput="validateAge()" placeholder="Enter your age">
+                    <small class="field-error" id="ageError"></small>
+                </div>
+
+                <div>
+                    <label for="studyProgram">Select Program</label>
+                    <select id="studyProgram">
+                        <option value="">-- Choose a program --</option>
+                        <option value="Marine Engineering (OICEW)">Marine Engineering (OICEW)</option>
+                        <option value="Electro-Technical Officer (ETO)">Electro-Technical Officer (ETO)</option>
+                        <option value="Junior Officer Engineering">Junior Officer Engineering</option>
+                        <option value="Management level Course">Management level Course</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">-- Choose a department --</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                    </select>
+                    <small class="field-error" id="departmentError"></small>
+                </div>
+
+                <button type="submit">Submit Registration</button>
+                <button type="button" id="clearBtn">Clear</button>
+                <p id="resultMessage"></p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Ethiopian Maritime Training Institute - Bahir Dar University
+    </footer>
+
+    <script>
+        const studentForm = document.getElementById("studentForm");
+        const resultMessage = document.getElementById("resultMessage");
+        const ageInput = document.getElementById("age");
+        const ageError = document.getElementById("ageError");
+        const programSelect = document.getElementById("studyProgram");
+        const departmentSelect = document.getElementById("department");
+        const departmentError = document.getElementById("departmentError");
+        const clearBtn = document.getElementById("clearBtn");
+
+        const departmentOfProgram = {
+            "Marine Engineering (OICEW)": "Mechanical Engineering",
+            "Electro-Technical Officer (ETO)": "Electrical Engineering",
+            "Junior Officer Engineering": "Electrical Engineering",
+            "Management level Course": "Mechanical Engineering"
+        };
+
+        function showMessage(text, type) {
+            resultMessage.textContent = text;
+            resultMessage.className = type;
+        }
+
+        function validatePasswords() {
+            const password = document.getElementById("password");
+            const confirmPassword = document.getElementById("confirmPassword");
+
+            if (password.value.length < 6) {
+                showMessage("Password must contain at least 6 characters.", "error");
+                return false;
+            }
+
+            if (!/[A-Za-z]/.test(password.value) || !/[0-9]/.test(password.value)) {
+                showMessage("Password must contain at least one letter and one number.", "error");
+                return false;
+            }
+
+            if (password.value !== confirmPassword.value) {
+                showMessage("Passwords do not match.", "error");
+                return false;
+            }
+
+            return true;
+        }
+
+        function validateAge() {
+            const text = ageInput.value.trim();
+
+            if (text === "") {
+                ageError.textContent = "Please enter your age.";
+                return false;
+            }
+
+            const age = Number(text);
+
+            if (!Number.isInteger(age) || age <= 0 || age > 100) {
+                ageError.textContent = "Please enter a real age as a whole number.";
+                return false;
+            }
+
+            if (age < 19) {
+                ageError.textContent = "Warning: you are " + age + ". You must be at least 19 years old.";
+                return false;
+            }
+
+            if (age > 25) {
+                ageError.textContent = "Warning: you are " + age + ". You must be 25 years old or younger.";
+                return false;
+            }
+
+            ageError.textContent = "";
+            return true;
+        }
+
+        function validateDepartment() {
+            const program = programSelect.value;
+            const department = departmentSelect.value;
+
+            if (department === "") {
+                departmentError.textContent = "Please select a department.";
+                return false;
+            }
+
+            if (program === "") {
+                departmentError.textContent = "";
+                return true;
+            }
+
+            const correctDepartment = departmentOfProgram[program];
+
+            if (department !== correctDepartment) {
+                departmentError.textContent = "Error: " + program + " belongs to " + correctDepartment + ", not " + department + ".";
+                return false;
+            }
+
+            departmentError.textContent = "";
+            return true;
+        }
+
+        programSelect.addEventListener("change", function() {
+            if (departmentSelect.value !== "") {
+                validateDepartment();
+            }
+        });
+
+        departmentSelect.addEventListener("change", validateDepartment);
+
+        studentForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const studentName = document.getElementById("studentName").value.trim();
+            const studentEmail = document.getElementById("studentEmail").value.trim();
+            const studentPhone = document.getElementById("studentPhone").value.replace(/[\s-]/g, "");
+            const studyProgram = programSelect.value;
+
+            const namePattern = /^[A-Za-z ]+$/;
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const phonePattern = /^(\+251|0)[79]\d{8}$/;
+
+            if (studentName.length < 3 || !namePattern.test(studentName)) {
+                showMessage("Please enter a valid full name (letters only, at least 3 characters).", "error");
+                return;
+            }
+
+            if (!emailPattern.test(studentEmail)) {
+                showMessage("Please enter a valid email address.", "error");
+                return;
+            }
+
+            if (!phonePattern.test(studentPhone)) {
+                showMessage("Please enter a valid Ethiopian mobile number (e.g., 09XXXXXXXX or +2519XXXXXXXX).", "error");
+                return;
+            }
+
+            if (!validatePasswords()) {
+                return;
+            }
+
+            if (!validateAge()) {
+                showMessage("Please correct your age.", "error");
+                return;
+            }
+
+            if (studyProgram === "") {
+                showMessage("Please select a training program.", "error");
+                return;
+            }
+
+            if (!validateDepartment()) {
+                showMessage("The program and department do not match.", "error");
+                return;
+            }
+
+            showMessage("Registration received for " + studentName + " under " + studyProgram + ".", "success");
+
+            studentForm.reset();
+        });
+
+        clearBtn.addEventListener("click", function() {
+            studentForm.reset();
+            ageError.textContent = "";
+            departmentError.textContent = "";
+            resultMessage.textContent = "";
+            resultMessage.className = "";
+        });
+    </script>
+
+</body>
+</html>

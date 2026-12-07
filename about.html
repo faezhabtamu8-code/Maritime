@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Ethiopian Maritime Training Institute</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0a2540;
+            background-image:  url('girls.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+             display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 20px 10px 10px 10px;}
+
+        
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+            line-height: 1.15;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-align: left;
+            color: #ffffff;
+            text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+        }
+
+        .logo {
+            width: 200px;
+            height: 200px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            object-fit: cover;
+            background-color: white;
+            padding: 1px;
+            border: 3px solid rgba(77, 184, 255, 0.85);
+            box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.08), 0 8px 24px rgba(0, 0, 0, 0.5);}
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 15px;
+            background-color: rgba(0, 40, 85, 0.88);
+            margin: 10px auto;
+            border-radius: 8px;
+            width: 95%;
+            max-width: 800px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s;
+            font-size: 15px;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: #0077cc;
+        }
+
+        main {
+            flex: 1;
+            max-width: 850px;
+            width: 92%;
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: rgba(10, 25, 47, 0.88);
+            padding: 25px;
+            margin: 20px auto 0;
+            width: 95%;
+            max-width: 800px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        h1, h2 {
+            margin-bottom: 12px;
+            color: #4db8ff;
+        }
+
+        p {
+            line-height: 1.65;
+            margin-bottom: 12px;
+        }
+
+        .facts {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .facts li {
+            background-color: rgba(255, 255, 255, 0.08);
+            padding: 10px 14px;
+            border-radius: 6px;
+        }
+
+        button {
+            background-color: #0077cc;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 6px;
+        }
+
+        button:hover {
+            background-color: #005fa3;
+        }
+
+        #extraInfo {
+            margin-top: 12px;
+            padding: 12px;
+            background-color: rgba(0, 119, 204, 0.2);
+            border-radius: 6px;
+            display: none;
+        }
+
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-top: 12px;
+        }
+
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+        }
+
+        .info-table th, .info-table td {
+            padding: 10px 12px;
+            text-align: left;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            vertical-align: top;
+        }
+
+        .info-table th {
+            background-color: rgba(0, 119, 204, 0.45);
+        }
+
+        .info-table tr:nth-child(even) td {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.75);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 720px) {
+            header { flex-direction: column; text-align: center; gap: 20px; }
+            header h1 { text-align: center; font-size: 2rem; }
+            .logo { width: 150px; height: 150px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Bahir Dar University Logo" class="logo">
+         <h1>Welcome to BDU <br>Maritime Academy!</h1>
+   
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="program.html">Programs</a>
+        <a href="registration.html">Registration</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+      <section class="card" id="who-we-are">
+
+            <h2>Who We Are</h2>
+
+            <p>
+                The BDU Maritime Academy, in collaboration with the
+                Ethiopian Maritime Training Institute (EMTI S.C.), provides
+                high-quality maritime training at Bahir Dar University.
+            </p>
+
+            <p>
+                Officially established in 2010, the Academy trains
+                high-caliber marine officers for the global maritime
+                industry. Located on the shores of Lake Tana at BDU's Peda
+                Campus in Bahir Dar, it is Ethiopia's premier specialized
+                maritime training center, transforming engineering graduates
+                into international seafarers.
+            </p>
+
+        </section>
+
+
+     
+
+        <section class="card" id="vision-mission">
+
+            <h2>Our Vision</h2>
+
+            <p>
+                To be a premier, world-class maritime center of excellence
+                in Africa, producing internationally certified marine
+                engineering officers and electro-technical professionals who
+                power global commercial fleets.
+            </p>
+
+            <h2>Our Mission</h2>
+
+            <p>
+                To provide practical, high-standard maritime education,
+                practical simulator exercises, and rigorous officer
+                leadership training that aligns directly with STCW standards
+                and global fleet demands.
+            </p>
+
+        </section>
+
+
+  
+
+        <section class="card" id="growth">
+
+            <h2>Institutional Growth &amp; Milestones</h2>
+
+            <div class="table-wrap">
+                <table class="info-table">
+                    <thead>
+                        <tr>
+                            <th>Metric / Feature</th>
+                            <th>Record</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>First Batch Graduated</td>
+                            <td>April 2012</td>
+                            <td>90 Marine Engineers graduated in the inaugural batch.</td>
+                        </tr>
+                        <tr>
+                            <td>Initial Programs</td>
+                            <td>Marine Engineering (ME)</td>
+                            <td>Postgraduate Diploma for Mechanical Engineering graduates.</td>
+                        </tr>
+                        <tr>
+                            <td>Current Programs</td>
+                            <td>ME &amp; ETO Tracks</td>
+                            <td>Marine Engineering and Electro-Technical Officer (ETO) training.</td>
+                        </tr>
+                        <tr>
+                            <td>Annual Training Capacity</td>
+                            <td>500+ Officers / Year</td>
+                            <td>Expanding towards a target capacity of 1,000 officers annually.</td>
+                        </tr>
+                        <tr>
+                            <td>Total Graduates to Date</td>
+                            <td>2,500+ Professionals</td>
+                            <td>Over 30 completed batches of qualified marine officers.</td>
+                        </tr>
+                        <tr>
+                            <td>Historic Milestone</td>
+                            <td>First Female Sailors Batch</td>
+                            <td>Graduated 27 female officers in 2026, breaking regional barriers.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+    
+
+        <section class="card" >
+
+            <h2>Career Pathways &amp; Hiring Linkages</h2>
+
+            <p>
+                Unlike standard academic programs, the Academy features an
+                integrated career placement architecture that guarantees
+                top-performing cadets immediate international employment
+                upon graduation.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Commercial Vessel Manning Partnerships:</strong>
+                    The Academy works closely with global shipping networks
+                    (such as EMA Marine GmbH, Hamburg) to place graduates
+                    directly on international commercial vessels.
+                </li>
+                <li>
+                    <strong>Guaranteed Sea-Time Internships:</strong>
+                    Graduates transition immediately from campus training
+                    into mandatory onboard practical sea training as junior
+                    officers.
+                </li>
+                <li>
+                    <strong>On-Campus Recruitment &amp; Interviews:</strong>
+                    Global hiring agents and maritime corporate managers
+                    visit BDU campus directly for candidate evaluation and
+                    onboarding.
+                </li>
+                <li>
+                    <strong>STCW &amp; IMO Compliance:</strong>
+                    Certification is fully aligned with International
+                    Maritime Organization (IMO) standards, allowing
+                    graduates to work anywhere in the global shipping
+                    industry.
+                </li>
+            </ul>
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <footer>
+        &copy; 2026 Ethiopian Maritime Training Institute - Bahir Dar University
+    </footer>
+
+    
+
+</body>
+</html>
